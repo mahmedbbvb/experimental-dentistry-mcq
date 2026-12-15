@@ -283,9 +283,10 @@ body.is-locked{overflow:hidden}
   main{max-width:1180px; margin-inline:auto; padding:26px 28px calc(104px + env(safe-area-inset-bottom))}
   body.no-nav main{padding-bottom:34px}
 
-  .qgrid{display:grid; grid-template-columns:minmax(0,1fr); gap:24px; align-items:start}
-  .qgrid:has(.explain:not([hidden])){grid-template-columns:minmax(0,1fr) 380px}
-  .qside{position:sticky; top:24px}
+  /* Keep question and explanation in one full-width column at every size. */
+  .qgrid{display:grid; grid-template-columns:minmax(0,1fr); gap:16px; align-items:start}
+  .qmain, .qside{min-width:0}
+  .qside{position:static; width:100%}
   .explain{margin-top:0}
   .qhead{margin-top:2px}
   .pagefoot{justify-content:flex-start; margin-top:18px}
