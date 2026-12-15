@@ -239,7 +239,7 @@
     if (/class=["'][^"']*\bexplain-steps\b/.test(source)) return source;
 
     // Present existing text as one step per sentence without changing its wording.
-    var steps = source.split(/(?<=[.!?؟])\s+(?=[\u0600-\u06FF])/u);
+    var steps = source.split(/(?<=[.!?؟])(?=\s+[\u0600-\u06FF])/u);
     return '<div class="explain-steps">' + steps.map(function (step) {
       return '<div class="explain-step">' + step.replace(/class="en"/g, 'class="en explain-equation"') + '</div>';
     }).join('') + '</div>';
