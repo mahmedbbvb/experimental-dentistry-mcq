@@ -325,3 +325,7 @@ body.is-locked{overflow:hidden}
   .navbar{inset-inline-start:290px; max-width:none; grid-template-columns:220px 220px; justify-content:start; padding-inline:28px}
   .modal-card{max-width:460px}
 }
+
+/* ---------- link back to the subject hub ---------- */
+.foot-btn.hub{color:var(--accent); border-color:#a7f3d0; background:#ecfdf5; text-decoration:none}
+.foot-btn.hub:active{background:#d1fae5}
